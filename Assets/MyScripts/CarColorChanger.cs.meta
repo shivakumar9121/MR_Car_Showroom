@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6afba424bef81184a8d3718f61cb706a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - blueMat: {fileID: 2100000, guid: 27bc44385ee106f49962a188173c47e5, type: 2}
+  - whiteMat: {fileID: 2100000, guid: fe79d6b01da5ec64f809e5aa863b60f2, type: 2}
+  - yellowMat: {fileID: 2100000, guid: 201648b77e6fbb042a5b6d61b140132e, type: 2}
+  - greenMat: {fileID: 2100000, guid: 8b96fa39053a2284db23a90b6eaf8e05, type: 2}
+  - redMat: {fileID: 2100000, guid: 76950160d9dd24c40ba0fb748d8811d6, type: 2}
+  - blackMat: {fileID: 2100000, guid: 1bd792e9f1424fb418b3a0adf36375c3, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
